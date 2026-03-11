@@ -1,0 +1,36 @@
+# ── Python ──────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+
+# ── Virtual environments ─────────────────────
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# ── PyInstaller build output ──────────────────
+build/
+dist/
+*.spec
+
+# ── IDE / Editor ─────────────────────────────
+.idea/
+.vscode/
+*.suo
+*.user
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Logs / temp ───────────────────────────────
+*.log
+*.tmp
+*.bak
+
